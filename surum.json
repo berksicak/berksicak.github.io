@@ -1,0 +1,32 @@
+{
+  "com.berksicak.hoppala": {
+    "ios": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    },
+    "android": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    }
+  },
+  "com.berksicak.catcantswim": {
+    "ios": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    },
+    "android": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    }
+  },
+  "com.berksicak.kuzukuzu": {
+    "ios": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    },
+    "android": {
+      "enAz": "1.0.0",
+      "magaza": ""
+    }
+  }
+}
